@@ -1,0 +1,28 @@
+{
+  "name": "abviewer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Live Azure DevOps work item tree viewer, built on the az CLI",
+  "license": "MIT",
+  "author": "Lars Fagerbakke",
+  "homepage": "https://github.com/larsfagerbakke/ABViewer",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/larsfagerbakke/ABViewer.git"
+  },
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "icon": "electron make-icon.js",
+    "dist:rpm": "bash ../../packaging/build-rpm.sh",
+    "dist:msi": "electron-builder --win msi --config electron-builder.yml"
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^26.0.0"
+  },
+  "dependencies": {
+    "@fortawesome/fontawesome-free": "^7.3.1"
+  },
+  "desktopName": "ABViewer.desktop"
+}

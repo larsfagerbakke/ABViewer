@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=ABViewer
+GenericName=Azure DevOps Work Item Viewer
+Comment=Live Azure DevOps work item tree viewer
+Exec=abviewer
+Icon=abviewer
+Terminal=false
+Categories=Development;
+StartupWMClass=ABViewer

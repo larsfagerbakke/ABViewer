@@ -1,0 +1,32 @@
+appId: com.larsfagerbakke.abviewer
+productName: ABViewer
+copyright: Copyright (c) 2026 Lars Fagerbakke
+directories:
+  output: ../../dist
+files:
+  - main.js
+  - preload.js
+  - renderer.js
+  - index.html
+  - styles.css
+  - icon.png
+  - package.json
+  - node_modules/@fortawesome/fontawesome-free/css/all.min.css
+  - node_modules/@fortawesome/fontawesome-free/webfonts/**
+win:
+  icon: icon.ico
+  target:
+    - target: msi
+      arch: x64
+msi:
+  oneClick: false
+  perMachine: false
+  artifactName: abviewer-${version}-x64.${ext}
+linux:
+  icon: icon.png
+  category: Development
+  maintainer: Lars Fagerbakke
+  vendor: Lars Fagerbakke
+  synopsis: Live Azure DevOps work item tree viewer
+  executableName: abviewer
+  target: dir

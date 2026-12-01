@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'">
+  <title>ABViewer</title>
+  <link rel="stylesheet" href="node_modules/@fortawesome/fontawesome-free/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="titlebar"><i class="fa-solid fa-sitemap logo"></i><span>ABViewer</span></div>
+  <form id="form">
+    <input id="id" placeholder="Work item ID" required pattern="\d+">
+    <button type="submit">Watch</button>
+    <span id="status"></span>
+  </form>
+  <div id="error"></div>
+  <main><ul id="tree" class="tree"></ul><div id="loader" hidden><div class="spinner"></div></div></main>
+  <script src="renderer.js"></script>
+</body>
+</html>
